@@ -6,7 +6,7 @@
 ### Params
 | Param         | Description                        | Example                   | Required   | Default
 | ------------- |------------------------------------| :------------------------:|:----------:|:-------------:|
-| ratesPair     | Markets price                      | eurusd                    |   *        |               |
+| quote         | Quote name                         | googl                     |   *        |               |
 | dateFrom      | Date range from                    | 2018-01-01 01:05:26       |            |               |
 | dateTo        | Date range to                      | 2018-01-02 01:05:27       |            | current datetime      |
 | page          | The page of the requested dataset  | 1                         |            |     1          |
