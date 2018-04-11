@@ -1,7 +1,7 @@
 # Get OHLC Stock Data
 
 ### Request Rates Example
-`GET https://beta.aitrading.com/api/v1/stock?quote=googl&dateFrom=2018-01-01%2001:05:26`
+`GET http://community.test/api/v1/quotes?stock=aapl&dateFrom=2017-08-02%2016:30:00.000Z&dateTo=2017-08-03%2016:30:00.000Z`
 
 ### Params
 | Param         | Description                        | Example                   | Required   | Default
