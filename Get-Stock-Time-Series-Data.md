@@ -1,7 +1,7 @@
 # Get OHLC Stock Data
 
 ### Request Rates Example
-`GET http://community.test/api/v1/quotes?stock=aapl&dateFrom=2017-08-02%2016:30:00.000Z&dateTo=2017-08-03%2016:30:00.000Z`
+`GET http://community.test/api/v1/quotes?stock=adbe&dateFrom=2017-08-02%2016:37:00.000Z&dateTo=2017-08-02%2017:06:00.000Z`
 
 ### Params
 | Param         | Description                        | Example                   | Required   | Default
