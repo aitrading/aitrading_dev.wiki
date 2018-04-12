@@ -5,8 +5,7 @@
 ### Available Params
 | Param         | Description     | Type                 | Example                   | Required   
 | ------------- |-----------------|----------------------| :------------------------:|:----------:|
-| name          | Object name     | string             | figure1                   |           |             |
-| data          | Object's data   | valid JSON string  | [ {"x":1, "y":2},{"x":3, "y":4} ] |   |             |
+| name          | Object name     | string             | figure1                   |           |            |
 | dependsOn     | Data source of dependent quotes|string|   eurusd                 |          |             |
 | dateFrom      | Date range start | datetime string  | 2018-01-01 01:05:26        |          |             |
 | dateTo      | Date range end   | datetime string    | 2018-01-02 01:05:26        |          |             |
