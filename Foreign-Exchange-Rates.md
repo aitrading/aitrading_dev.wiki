@@ -1,5 +1,5 @@
 ### Request Rates Example
-`GET https://beta.aitrading.com/api/v1/rates?ratesPair=audjpy&dateFrom=2018-01-01%2001:05:26`
+`GET https://ml_test.aitrading.com/api/v1/rates?ratesPair=audjpy&dateFrom=2018-01-01%2001:05:26`
 
 ### Params
 | Param         | Description                        | Example                   | Required   | Default
