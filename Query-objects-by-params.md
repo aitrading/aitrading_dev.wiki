@@ -1,5 +1,5 @@
 ### Get ML Object by any params
-`GET http://ml.test.aitrading.com/api/v1/objects/query?type=ThreeLineStrike`
+`GET http://ml_test.aitrading.com/api/v1/objects/query?type=ThreeLineStrike`
 
 
 ### Available Params
