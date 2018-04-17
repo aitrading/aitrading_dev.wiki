@@ -1,7 +1,7 @@
 # Get OHLC Stock Data
 
 ### Request Rates Example
-`GET http://ml_test.aitrading.com/api/v1/quotes?stock=adbe&dateFrom=2017-08-02%2016:37:00.000Z&dateTo=2017-08-02%2017:06:00.000Z`
+`GET https://ml_test.aitrading.com/api/v1/quotes?stock=adbe&dateFrom=2017-08-02%2016:37:00.000Z&dateTo=2017-08-02%2017:06:00.000Z`
 
 ### Params
 | Param         | Description                        | Example                   | Required   | Default
