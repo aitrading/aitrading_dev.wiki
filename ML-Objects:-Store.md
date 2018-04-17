@@ -1,5 +1,5 @@
 ### Save ML Object
-`POST http://ml_test.aitrading.com/api/v1/objects/store`
+`POST https://ml_test.aitrading.com/api/v1/objects/store`
 
 
 ### Params
