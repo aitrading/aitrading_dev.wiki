@@ -1,5 +1,5 @@
 ### Get ML Object by it's name
-`GET http://ml.test.aitrading.com/api/v1/objects/get-by-name?name=lines`
+`GET http://ml_test.aitrading.com/api/v1/objects/get-by-name?name=lines`
 
 
 ### Params
