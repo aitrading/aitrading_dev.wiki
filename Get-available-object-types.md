@@ -1,6 +1,6 @@
 
 ### Request Rates Example
-`GET http://ml.test.aitrading.com/api/v1/objects/types`
+`GET http://ml_test.aitrading.com/api/v1/objects/types`
 
 ### Params
 _no params_
