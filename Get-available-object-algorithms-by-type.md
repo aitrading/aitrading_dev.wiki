@@ -1,6 +1,6 @@
 
 ### Request Rates Example
-`GET http://ml.test.aitrading.com/api/v1/objects/algorithms`
+`GET http://ml_test.aitrading.com/api/v1/objects/algorithms`
 
 ### Params
 | Param         | Description                        | Example                   | Required   | Default
