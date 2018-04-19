@@ -1,5 +1,5 @@
 
-### Request Rates Example
+### Request algorithms example
 `GET https://ml_test.aitrading.com/api/v1/objects/algorithms`
 
 ### Params
