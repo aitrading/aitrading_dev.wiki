@@ -13,8 +13,8 @@ _none_
 {
   "success": true,
   "data": [
-    "Korobov-1",
-    "Denis-1"
+    "aapl",
+    "googl"
   ],
   "message": "Papers retrieved successfully"
 }
