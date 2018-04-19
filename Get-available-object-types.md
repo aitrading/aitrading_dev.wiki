@@ -3,7 +3,9 @@
 `GET https://ml_test.aitrading.com/api/v1/objects/types`
 
 ### Params
-_no params_
+| Param         | Description                        | Example                   | Required   | Default
+| ------------- |------------------------------------| :------------------------:|:----------:|:-------------:|
+| paper         | Filter types by paper              | aapl                      |            |               |
 
 ### Response Example
 **HTTP/1.1 200 OK**
