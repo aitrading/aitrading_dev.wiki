@@ -6,7 +6,7 @@
 | Param         | Description                        | Example                   | Required   | Default
 | ------------- |------------------------------------| :------------------------:|:----------:|:-------------:|
 | type          | Filter algorithms by type          | lines                     |   *        |               |
-
+| paper         | Filter algorithms by paper         | aapl                      |            |               |
 
 ### Response Example
 **HTTP/1.1 200 OK**
