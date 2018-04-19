@@ -1,5 +1,5 @@
 
-### Request Rates Example
+### Request types example
 `GET https://ml_test.aitrading.com/api/v1/objects/types`
 
 ### Params
