@@ -1,6 +1,6 @@
 
 ### Request algorithms example
-`GET https://ml_test.aitrading.com/api/v1/objects/algorithms`
+`GET /api/v1/objects/algorithms`
 
 ### Params
 | Param         | Description                        | Example                   | Required   | Default
