@@ -1,6 +1,6 @@
 
 ### Request available object's papers example
-`GET https://ml_test.aitrading.com/api/v1/objects/papers`
+`GET /api/v1/objects/papers`
 
 ### Params
 _none_
