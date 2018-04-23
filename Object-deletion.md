@@ -1,5 +1,5 @@
 ### Delete one object by criteria
-`POST https://ml_test.aitrading.com/api/v1/objects/delete`
+`POST /api/v1/objects/delete`
 
 You can use any of the criterias below
 
