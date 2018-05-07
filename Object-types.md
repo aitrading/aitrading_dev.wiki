@@ -4,7 +4,8 @@ Here bellow listed different available formats for accepted Objects types
 
 ## Line
 
-```{
+```
+{
     type: 'line',
     data : [{
         "y1": 159.6576056338028,
