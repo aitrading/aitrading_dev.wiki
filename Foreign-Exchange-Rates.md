@@ -1,5 +1,5 @@
 ### Request Rates Example
-`GET /api/v1/rates?source=binance&ratesPair=audjpy&dateFrom=2018-01-01%2001:05:26`
+`GET /api/v1/rates?source=binance&ratesPair=btcusdt&dateFrom=2018-01-01%2001:05:26`
 
 ### Params
 | Param         | Description                        | Example                   | Required   | Default
