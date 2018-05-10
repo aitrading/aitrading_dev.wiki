@@ -27,6 +27,7 @@
         "$oid": "5acfae50723f2c8540369c66"
       },
       "name": "figure1",
+      "source": "binance",
       "dependsOn": "aapl",
       "dateFrom": "2017-08-11 16:50:00",
       "dateTo": "2017-08-11 17:04:00",
@@ -48,6 +49,7 @@
         "$oid": "5acfae63723f2c8540369c67"
       },
       "name": "figure2",
+      "source": "binance",
       "dependsOn": "aapl",
       "dateFrom": "2017-09-12 17:46:00",
       "dateTo": "2017-09-12 18:00:00",
@@ -69,6 +71,7 @@
         "$oid": "5acfae6e723f2c8540369c68"
       },
       "name": "figure3",
+      "source": "binance",
       "dependsOn": "aapl",
       "dateFrom": "2017-09-19 22:37:00",
       "dateTo": "2017-09-19 22:51:00",
