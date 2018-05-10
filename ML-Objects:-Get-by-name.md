@@ -22,6 +22,7 @@
         "$oid": "5ac1d9a5dc5f165303e6f53c"
       },
       "name": "figure1",
+      "source": "binance",
       "dependsOn": "audjpy",
       "dateFrom": "2018-01-01 01:05:26",
       "dateTo": "2018-01-02 01:05:27",
