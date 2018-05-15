@@ -3,9 +3,10 @@
 
 
 ### Available Params
-| Param         | Description     | Type                 | Example                   | Required   
-| ------------- |-----------------|----------------------| :------------------------:|:----------:|
-| name          | Object name     | string             | figure1                   |           |            |
+| Param         | Description     | Type                 | Example                 | Required   
+| ------------- |-----------------|----------------------| :----------------------:|:--------:|
+| _id           | Object ID       | string               | 5acdfded723f2c8540369c5a|          |             |
+| name          | Object name     | string               | figure1                 |          |             |
 | dependsOn     | Data source of dependent quotes|string|   eurusd                 |          |             |
 | dateFrom      | Date range start | datetime string  | 2018-01-01 01:05:26        |          |             |
 | dateTo      | Date range end   | datetime string    | 2018-01-02 01:05:26        |          |             |
