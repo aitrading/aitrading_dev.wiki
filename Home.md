@@ -2,5 +2,9 @@ Welcome to the aitrtading_dev wiki!
 
 Contents:
 1. [Architecture of the project](https://github.com/aitrading/aitrtading_dev/wiki/Architecture)
-2. OHLCV API
-3. ML Objects API
+2. OHLCV data
+    1. OHLCV data API
+    2. [Data sources to consider](https://github.com/aitrading/aitrtading_dev/wiki/Data-sources)
+3. ML Objects
+    1. [Domain model](https://github.com/aitrading/aitrtading_dev/wiki/Domain-model)
+    2. ML Objects API
