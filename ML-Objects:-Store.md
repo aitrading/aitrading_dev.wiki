@@ -13,6 +13,7 @@
 | dateTo      | Date range end   | datetime string    | 2018-01-02 01:05:26        |   *        |             |
 | type          | Type of the object | string [A-Za-z0-9-] |    head-and-shoulders |   *        |             |
 | algorithm      | Algorithm of the object | string [A-Za-z0-9-] | Korobov-1       |   *        |             |
+| published    | Is the object published | bool         | false                    |            |    false    |
 
 ### Response Example
 **HTTP/1.1 200 OK**
