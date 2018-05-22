@@ -6,8 +6,8 @@ Here bellow listed different available formats for accepted Objects types
 
 ```
 {
-    type: 'line',
-    data : [{
+    "type": "line",
+    "data" : [{
         "y1": 159.6576056338028,
         "x1": "2017-09-08 17:30:00"
     }, {
@@ -21,8 +21,8 @@ Here bellow listed different available formats for accepted Objects types
 
 ```
 {
-    type: 'rectangle',
-    data : [{
+    "type": "rectangle",
+    "data" : [{
         "y1": 159.6576056338028,
         "x1": "2017-09-08 17:30:00"
     }, {
