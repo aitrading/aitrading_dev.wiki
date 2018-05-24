@@ -5,7 +5,7 @@
 ### Params
 | Param         | Description     | Type               | Example                   | Required   | Default     
 | ------------- |-----------------|--------------------| :------------------------:|:----------:|:-----------:|
-| name          | Object name     | string             | figure1                   |   *        |             |
+| name          | Object name     | string [A-Za-z0-9-]            | figure1                   |   *        |             |
 | data          | Object's data   | valid JSON string  | [ {"x":1, "y":2},{"x":3, "y":4} ] |  * |             |
 | source        | Financial data source |  string      | binance                   |          |      rates            |
 | dependsOn     | Data source of dependent quotes. See [available quotes values](https://github.com/aitrading/aitrtading_dev/wiki/Get-Stock-Time-Series-Data#available-rates-pairs)|string|   aapl |    *     |   |
