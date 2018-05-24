@@ -15,6 +15,10 @@
 | algorithm      | Algorithm of the object | string [A-Za-z0-9-] | Korobov-1       |   *        |             |
 | published    | Is the object published | bool         | false                    |            |    false    |
 
+Поле `name` - уникально. Если объект с таким имененм уже есть, то объект редактируется, а не создаётся. 
+
+Объекты с `published = true` становятся immutable блокируются для редактирования. 
+
 ### Response Example
 **HTTP/1.1 200 OK**
 `Content-Type: application/vnd.api+json`
