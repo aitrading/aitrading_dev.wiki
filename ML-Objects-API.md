@@ -14,9 +14,9 @@
 
 [API для записи и редактирования Объектов](https://github.com/aitrading/aitrtading_dev/wiki/ML-Objects:-Store)
 
-[Поиск объектов по атрибутам](https://github.com/aitrading/aitrtading_dev/wiki/Query-objects-by-params)
+[Поиск Объектов по атрибутам](https://github.com/aitrading/aitrtading_dev/wiki/Query-objects-by-params)
 
-[Удаление объектов](https://github.com/aitrading/aitrtading_dev/wiki/Object-deletion)
+[Удаление Объектов](https://github.com/aitrading/aitrtading_dev/wiki/Object-deletion)
 
 [API по форматам отображения Объектов](https://github.com/aitrading/aitrtading_dev/wiki/Object-types)
 
