@@ -34,7 +34,7 @@ _(Binance, NYSE, etc)_
 }
 ```
 
-Для запроса любых цен из любого источника за любой период времени используется API endpoint https://github.com/aitrading/aitrtading_dev/wiki/Foreign-Exchange-Rates
+Для запроса любых цен из любого источника за любой период времени используется [OHLCV Data API](https://github.com/aitrading/aitrtading_dev/wiki/OHLCV-data-API)
 
 ## ML Objects
 
