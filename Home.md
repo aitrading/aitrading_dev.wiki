@@ -7,4 +7,4 @@ Contents:
     2. [Data sources to consider](https://github.com/aitrading/aitrtading_dev/wiki/Data-sources)
 3. ML Objects
     1. [Domain model](https://github.com/aitrading/aitrtading_dev/wiki/Domain-model)
-    2. ML Objects API
+    2. [ML Objects API](https://github.com/aitrading/aitrtading_dev/wiki/ML-Objects-API)
