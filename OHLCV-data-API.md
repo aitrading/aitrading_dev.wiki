@@ -1,6 +1,21 @@
 ### Get available sources
-To be done<br>
-output: list of names of DBs in Mongo corresponding to data sources
+`GET /api/v1/quotes/list`
+
+### Response Example
+**HTTP/1.1 200 OK**
+`Content-Type: application/vnd.api+json`
+
+```
+{
+  "success": true,
+  "data": [
+    "binance",
+    "rates"
+  ],
+  "message": "Sources retrieved successfully"
+}
+```
+
 ### Get available ticker-frequency pairs for source
 `GET /api/v1/quotes/list`
 
@@ -21,7 +36,7 @@ output: list of names of DBs in Mongo corresponding to data sources
     "aapl_1m",
     "googl_1m"
   ],
-  "message": "Papers retrieved successfully"
+  "message": "Quotes retrieved successfully"
 }
 ```
 
