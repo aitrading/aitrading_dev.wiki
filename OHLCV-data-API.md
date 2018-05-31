@@ -18,8 +18,8 @@ output: list of names of DBs in Mongo corresponding to data sources
 {
   "success": true,
   "data": [
-    "aapl",
-    "googl"
+    "aapl_1m",
+    "googl_1m"
   ],
   "message": "Papers retrieved successfully"
 }
