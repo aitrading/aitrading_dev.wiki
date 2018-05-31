@@ -1,9 +1,12 @@
 
-### Request available object's papers example
-`GET /api/v1/objects/papers`
+### Request available quotes endpoint
+`GET /api/v1/quotes/list`
 
 ### Params
-_none_
+| Param         | Description                        | Example                   | Required   | Default
+| ------------- |------------------------------------| :------------------------:|:----------:|:-------------:|
+| source        | Markets source. Default: rates. Available: rates, binance  |   |             |               |
+
 
 ### Response Example
 **HTTP/1.1 200 OK**
