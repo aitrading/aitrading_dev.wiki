@@ -1,7 +1,7 @@
 ### Get available sources
 `GET /api/v1/quotes/list`
 
-### Response Example
+#### Response Example
 **HTTP/1.1 200 OK**
 `Content-Type: application/vnd.api+json`
 
@@ -25,7 +25,7 @@
 | source        | Markets source. Default: rates. Available: rates, binance  | binance |             |    rates   |
 
 
-### Response Example
+#### Response Example
 **HTTP/1.1 200 OK**
 `Content-Type: application/vnd.api+json`
 
@@ -54,7 +54,7 @@
 | page          | The page of the requested dataset  | 1                         |            |     1          |
 
 
-### Description
+#### Description
 
 Здесь доступны курсы криптовалют `binance`, которые на текущий момент решили взять за основной источник данных для исследований.
 
@@ -66,7 +66,7 @@ Cоответствующий параметр `source` добавлен в пе
 То есть теперь, если найдена фигура в базе цен `binance` для криптовалютной пары, например `btgbtc`, значит при сохранении объекта необходимо указать `source=binance` и `dependsOn=btgbtc`
 
 Текущий источник по умалчанию называется `rates`.
-### Response Example
+#### Response Example
 **HTTP/1.1 200 OK**
 `Content-Type: application/vnd.api+json`
 
