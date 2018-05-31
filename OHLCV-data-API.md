@@ -2,10 +2,30 @@
 To be done<br>
 output: list of names of DBs in Mongo corresponding to data sources
 ### Get available ticker-frequency pairs for source
-To be done<br>
-input: data source name<br>
-output: list of pairs (ticker, frequency)<br>
-idea is the same as [Get-available-papers-in-objects-collection](https://github.com/aitrading/aitrtading_dev/wiki/Get-available-papers-in-objects-collection)
+`GET /api/v1/quotes/list`
+
+### Params
+| Param         | Description                        | Example                   | Required   | Default
+| ------------- |------------------------------------| :------------------------:|:----------:|:-------------:|
+| source        | Markets source. Default: rates. Available: rates, binance  | binance |             |    rates   |
+
+
+### Response Example
+**HTTP/1.1 200 OK**
+`Content-Type: application/vnd.api+json`
+
+```
+{
+  "success": true,
+  "data": [
+    "aapl",
+    "googl"
+  ],
+  "message": "Papers retrieved successfully"
+}
+```
+
+
 ### Get OHLCV data for ticker
 `GET /api/v1/rates?source=binance&ratesPair=btcusdt&dateFrom=2018-01-01%2001:05:26`
 
