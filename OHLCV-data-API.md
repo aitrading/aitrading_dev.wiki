@@ -1,5 +1,5 @@
 ### Get available sources
-`GET /api/v1/quotes/list`
+`GET /api/v1/sources/list`
 
 #### Response Example
 **HTTP/1.1 200 OK**
