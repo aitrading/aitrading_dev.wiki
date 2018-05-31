@@ -5,7 +5,7 @@
 ### Params
 | Param         | Description                        | Example                   | Required   | Default
 | ------------- |------------------------------------| :------------------------:|:----------:|:-------------:|
-| source        | Markets source. Default: rates. Available: rates, binance  |   |             |               |
+| source        | Markets source. Default: rates. Available: rates, binance  | binance |             |    rates   |
 
 
 ### Response Example
