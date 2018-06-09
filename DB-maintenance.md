@@ -4,8 +4,8 @@ Create db dump to archive:
 
 Create collection dump to archive:
 
-`mongodump --archive=rates.20180608.archive --db rates --collection aapl --gzip`
+`mongodump --archive=rates.20180608.gziped.archive --db rates --collection aapl --gzip`
 
 Restoring 
 
-`mongorestore --archive=rates.20180608.archive --db rates --gzip`
+`mongorestore --archive=rates.20180608.gziped.archive --db rates --gzip`
