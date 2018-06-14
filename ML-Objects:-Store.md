@@ -17,6 +17,63 @@
 
 Поле `name` - уникально. Если объект с таким имененм уже есть, то объект редактируется, а не создаётся. 
 
+### Поле дата
+
+```json
+{
+    "title": "A set of Object's data to draw in chart",
+    "type": "array",
+    "additionalItems": false,
+    "items": {
+        "type": "object",
+        "title": "Figures to draw",
+        "properties": {
+            "data": {
+                "title": "The data of the object",
+                "description": "Coordinates of the object figures to draw",
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "title": "Drawing point",
+                    "anyOf": [
+                        {
+                            "$ref": "#/definitions/coordinates"
+                        }
+                    ]
+                },
+                "minItems": 1
+            },
+            "type": {
+                "title": "The type of the figure to draw",
+                "type": "string"
+            }
+        },
+        "required": "data"
+    },
+    "minItems": 1,
+    "definitions": {
+        "coordinates": {
+            "properties": {
+                "x": {
+                    "title": "The abscissa coordinate of the drawing point",
+                    "type": "string",
+                    "format": "date-time"
+                },
+                "y": {
+                    "title": "The ordinate coordinate of the drawing point",
+                    "type": "number"
+                }
+            },
+            "required": [
+                "x",
+                "y"
+            ]
+        }
+    }
+}
+
+```
+
 Объекты с `published = true` становятся immutable блокируются для редактирования. 
 
 ### Response Example
